@@ -1,0 +1,6 @@
+# Preserve the tested source bytes across checkouts, including the source JAR.
+* -text
+gradlew text eol=lf
+*.png binary
+*.ogg binary
+*.jar binary

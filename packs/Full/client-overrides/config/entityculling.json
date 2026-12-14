@@ -1,0 +1,10 @@
+{
+  "configVersion": 9,
+  "safeMode": true,
+  "renderNametagsThroughWalls": true,
+  "tracingDistance": 96,
+  "sleepDelay": 10,
+  "hitboxLimit": 50,
+  "tickCulling": true,
+  "disableF3": false
+}

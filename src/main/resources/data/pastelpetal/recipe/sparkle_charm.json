@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "NSN",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "N": "minecraft:glowstone_dust",
+    "S": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "id": "pastelpetal:sparkle_charm",
+    "count": 1
+  }
+}

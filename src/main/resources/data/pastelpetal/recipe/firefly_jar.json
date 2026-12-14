@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "GBG",
+    " G "
+  ],
+  "key": {
+    "S": "#minecraft:wooden_buttons",
+    "G": "minecraft:glass",
+    "B": "minecraft:glow_berries"
+  },
+  "result": {
+    "id": "pastelpetal:firefly_jar",
+    "count": 1
+  }
+}

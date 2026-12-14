@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "pastelpetal:block/strawberry_bush_age3"
+  }
+}

@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:record_player"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/record_player"}

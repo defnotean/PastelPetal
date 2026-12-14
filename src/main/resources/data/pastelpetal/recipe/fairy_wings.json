@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FAF",
+    "FGF",
+    "F F"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "pastelpetal:fairy_wings",
+    "count": 1
+  }
+}

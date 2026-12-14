@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "P": "minecraft:pink_petals",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "pastelpetal:sakura_parasol",
+    "count": 1
+  }
+}

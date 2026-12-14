@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"material":{"conditions":{"items":[{"items":"minecraft:jungle_leaves"}]},"trigger":"minecraft:inventory_changed"},"learned":{"conditions":{"recipes":"pastelpetal:monstera"},"trigger":"minecraft:recipe_unlocked"}},"requirements":[["material","learned"]],"rewards":{"recipes":["pastelpetal:monstera"]}}

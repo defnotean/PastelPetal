@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "pastelpetal:strawberry_cake_block",
+        "state": {
+          "bites": "0"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pastelpetal:strawberry_cake"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "pastelpetal:blocks/strawberry_cake_block"
+}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"material":{"conditions":{"items":[{"items":"minecraft:glow_berries"}]},"trigger":"minecraft:inventory_changed"},"learned":{"conditions":{"recipes":"pastelpetal:firefly_jar"},"trigger":"minecraft:recipe_unlocked"}},"requirements":[["material","learned"]],"rewards":{"recipes":["pastelpetal:firefly_jar"]}}

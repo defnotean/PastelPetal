@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:espresso_machine"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/espresso_machine"}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  A",
+    " S ",
+    "P  "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "S": "minecraft:gold_ingot",
+    "P": "minecraft:stick"
+  },
+  "result": {
+    "id": "pastelpetal:sparkle_wand",
+    "count": 1
+  }
+}

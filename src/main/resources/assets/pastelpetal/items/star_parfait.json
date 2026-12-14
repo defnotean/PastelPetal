@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":["gui","head"],"model":{"type":"minecraft:model","model":"pastelpetal:item/atelier/star_parfait"}}],"fallback":{"type":"minecraft:model","model":"pastelpetal:item/tableware/star_parfait"}}}

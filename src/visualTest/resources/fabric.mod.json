@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1, "id": "pastelpetal_visual", "name": "PastelPetal visual QA", "version": "1.0",
+  "environment": "client", "entrypoints": {"fabric-client-gametest":["studio.VisualChecks"]}
+}

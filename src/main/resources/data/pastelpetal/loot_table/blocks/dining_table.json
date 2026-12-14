@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:dining_table"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/dining_table"}

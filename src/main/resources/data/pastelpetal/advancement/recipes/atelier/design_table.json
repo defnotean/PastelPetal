@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"material":{"conditions":{"items":[{"items":"minecraft:map"}]},"trigger":"minecraft:inventory_changed"},"learned":{"conditions":{"recipes":"pastelpetal:design_table"},"trigger":"minecraft:recipe_unlocked"}},"requirements":[["material","learned"]],"rewards":{"recipes":["pastelpetal:design_table"]}}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SGS",
+    "TTT"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "G": "minecraft:glowstone_dust",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "pastelpetal:fairy_lights",
+    "count": 2
+  }
+}

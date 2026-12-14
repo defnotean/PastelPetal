@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"material":{"conditions":{"items":[{"items":"#minecraft:wool"}]},"trigger":"minecraft:inventory_changed"},"learned":{"conditions":{"recipes":"pastelpetal:tufted_headboard"},"trigger":"minecraft:recipe_unlocked"}},"requirements":[["material","learned"]],"rewards":{"recipes":["pastelpetal:tufted_headboard"]}}

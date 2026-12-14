@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","show_notification":false,"pattern":[" A ","BBB"],"key":{"A":"minecraft:redstone","B":"minecraft:stone_button"},"result":{"id":"pastelpetal:keyboard","count":1}}

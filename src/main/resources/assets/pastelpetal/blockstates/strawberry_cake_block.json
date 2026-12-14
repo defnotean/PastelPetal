@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "pastelpetal:block/strawberry_cake_0"
+    },
+    "bites=1": {
+      "model": "pastelpetal:block/strawberry_cake_1"
+    },
+    "bites=2": {
+      "model": "pastelpetal:block/strawberry_cake_2"
+    },
+    "bites=3": {
+      "model": "pastelpetal:block/strawberry_cake_3"
+    }
+  }
+}

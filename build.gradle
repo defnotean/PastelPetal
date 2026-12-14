@@ -1,0 +1,180 @@
+import java.nio.file.Files
+
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.rootProject.name
+}
+
+repositories {
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"pastelpetal" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def modVer = project.version
+	inputs.property "version", modVer
+
+	filesMatching("fabric.mod.json") {
+		expand "version": modVer
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+sourceSets {
+    regression {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+tasks.register('regressionChecks', JavaExec) {
+    dependsOn regressionClasses
+    classpath = sourceSets.regression.runtimeClasspath
+    mainClass = 'ca.defnotean.pastelpetal.gameplay.RegressionChecks'
+    enableAssertions = true
+}
+check.dependsOn regressionChecks
+
+sourceSets {
+    visualTest {
+        compileClasspath += sourceSets.client.output + sourceSets.main.output + sourceSets.client.compileClasspath
+        runtimeClasspath += sourceSets.client.output + sourceSets.main.output + sourceSets.client.runtimeClasspath
+    }
+    gametest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+loom {
+    mods {
+        pastelpetal_tests { sourceSet sourceSets.gametest }
+        pastelpetal_visual { sourceSet sourceSets.visualTest }
+    }
+    runs {
+        petalTest {
+            server()
+            name "PastelPetal world checks"
+            source sourceSets.gametest
+            vmArg "-Dfabric-api.gametest"
+            vmArg "-Dfabric-api.gametest.report-file=reports/results.xml"
+            vmArg "-Djava.awt.headless=true"
+            vmArg "-XX:ActiveProcessorCount=3"
+            vmArg "-Xmx1500m"
+            runDir "build/test-world"
+        }
+    }
+}
+
+// Prepare a Fabric client QA classpath without launching any visible client window.
+tasks.register('prepareVisualTest') {
+    notCompatibleWithConfigurationCache('Uses Loom runtime classpaths for a local private test client')
+    dependsOn visualTestClasses, configureClientLaunch
+    doLast {
+        def run = tasks.named("runClient").get()
+        def cp = (run.classpath + sourceSets.visualTest.output).asPath
+        def out = file("build/visual-test/launch.args")
+        out.parentFile.mkdirs()
+        def values = run.jvmArgs + run.systemProperties.collect { k,v -> "-D" + k + "=" + v } +
+            ['-Xmx2400m', '-XX:ActiveProcessorCount=3', '-Dfabric.client.gametest',
+             '-Dfabric.client.gametest.modid=pastelpetal_visual', '-Djava.awt.headless=true',
+             '--enable-native-access=ALL-UNNAMED', '-cp', cp, 'studio.DesktopCheck', run.mainClass.get()] + run.args
+        out.text = values.collect { '"' + it.toString().replace('\\','/') + '"' }.join('\n')
+    }
+}
+
+// Exercise the actual deliverable with separate test mods. The Minecraft and
+// Fabric runtimes come from the local Loom installation, outside the release.
+tasks.register('prepareArchiveTests') {
+    notCompatibleWithConfigurationCache('Uses the current Loom launch profile for packaged tests')
+    dependsOn jar, sourcesJar, gametestClasses, prepareVisualTest
+    doLast {
+        def mod = tasks.named('jar').get().archiveFile.get().asFile
+        def skip = (sourceSets.main.output + sourceSets.client.output).files*.canonicalFile as Set
+        def src = file('.gradle/loom-cache/launch.cfg')
+        def cfg = file('build/archive-tests/launch.cfg')
+        cfg.parentFile.mkdirs()
+        cfg.text = src.readLines().collect { line ->
+            if (!line.trim().startsWith('fabric.classPathGroups=')) return line
+            def entries = line.substring(line.indexOf('=')+1).split(java.util.regex.Pattern.quote(File.pathSeparator+File.pathSeparator))
+            def groups = entries.findAll { group ->
+                !group.split(java.util.regex.Pattern.quote(File.pathSeparator)).any { part -> skip.contains(file(part).canonicalFile) }
+            }
+            return '\tfabric.classPathGroups=' + groups.join(File.pathSeparator+File.pathSeparator)
+        }.join('\n')+'\n'
+        for (def side : ['client','server']) {
+            def client = side == 'client'
+            def run = tasks.named(client?'runClient':'runPetalTest').get()
+            def fixtures = client ? sourceSets.visualTest.output : sourceSets.gametest.output
+            def libs = (run.classpath + fixtures).files.findAll { f -> !skip.contains(f.canonicalFile) }
+            def cp = files([mod]+libs).asPath
+            def out = file(client?'build/visual-test/archive.args':'build/archive-tests/server/archive.args')
+            out.parentFile.mkdirs()
+            def options = ['-Djava.awt.headless=true','-XX:ActiveProcessorCount=3',
+                '-Dpetal.archive='+mod.absolutePath,'-Dfabric.dli.config='+cfg.absolutePath,
+                '-Dfabric.dli.env='+side,'-Dfabric.dli.main=net.fabricmc.loader.impl.launch.knot.Knot'+side.capitalize()]
+            if (client) options += ['-Xmx2400m','-Dfabric.client.gametest','-Dfabric.client.gametest.modid=pastelpetal_visual','--enable-native-access=ALL-UNNAMED']
+            else options += ['-Xmx1500m','-Dfabric-api.gametest','-Dfabric-api.gametest.report-file=reports/results.xml']
+            options += ['-cp',cp]
+            if(client) options += ['studio.DesktopCheck']
+            options += [run.mainClass.get()] + run.args
+            out.text = options.collect { '"' + it.toString().replace('\\','/') + '"' }.join('\n')+'\n'
+        }
+    }
+}
+tasks.register('runArchiveTest', Exec) {
+    dependsOn prepareArchiveTests
+    workingDir file('build/archive-tests/server')
+    executable new File(System.getProperty('java.home'), 'bin/java')
+    args '@archive.args'
+}
+
+// Two independent JVMs with the same throwaway world and fixed player identity.
+def restartId = UUID.randomUUID().toString()
+['seed','verify'].each { phase ->
+    tasks.register('restart' + phase.capitalize(), Exec) {
+        notCompatibleWithConfigurationCache('Requires a fresh shared test world for each run')
+        dependsOn phase == 'seed' ? 'prepareArchiveTests' : 'restartSeed'
+        def world = file("build/restart-tests/$restartId")
+        doFirst { world.mkdirs() }
+        workingDir world
+        executable new File(System.getProperty('java.home'), 'bin/java')
+        args "-Dpetal.restart=$phase", "-Dpetal.identity=$restartId",
+                '@' + file('build/archive-tests/server/archive.args').absolutePath
+        doLast {
+            Files.copy(new File(world, 'reports/results.xml').toPath(),
+                new File(world, "reports/${phase}.xml").toPath())
+        }
+    }
+}

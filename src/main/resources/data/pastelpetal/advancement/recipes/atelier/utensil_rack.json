@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"material":{"conditions":{"items":[{"items":"minecraft:iron_nugget"}]},"trigger":"minecraft:inventory_changed"},"learned":{"conditions":{"recipes":"pastelpetal:utensil_rack"},"trigger":"minecraft:recipe_unlocked"}},"requirements":[["material","learned"]],"rewards":{"recipes":["pastelpetal:utensil_rack"]}}

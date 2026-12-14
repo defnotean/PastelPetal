@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:bud_vase"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/bud_vase"}

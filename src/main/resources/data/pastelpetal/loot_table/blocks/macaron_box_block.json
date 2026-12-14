@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "pastelpetal:macaron_box_block",
+        "state": {
+          "bites": "0"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pastelpetal:macaron_box"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "pastelpetal:blocks/macaron_box_block"
+}

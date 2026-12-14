@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "color=sakura": {
+      "model": "pastelpetal:block/picnic_blanket_sakura"
+    },
+    "color=lavender": {
+      "model": "pastelpetal:block/picnic_blanket_lavender"
+    },
+    "color=mint": {
+      "model": "pastelpetal:block/picnic_blanket_mint"
+    },
+    "color=peach": {
+      "model": "pastelpetal:block/picnic_blanket_peach"
+    },
+    "color=buttercream": {
+      "model": "pastelpetal:block/picnic_blanket_buttercream"
+    },
+    "color=sky": {
+      "model": "pastelpetal:block/picnic_blanket_sky"
+    }
+  }
+}

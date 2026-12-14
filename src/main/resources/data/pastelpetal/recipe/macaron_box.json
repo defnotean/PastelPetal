@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:egg",
+    "minecraft:pink_dye",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "pastelpetal:macaron_box",
+    "count": 1
+  }
+}

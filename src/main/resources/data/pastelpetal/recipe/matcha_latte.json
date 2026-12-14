@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:milk_bucket",
+    "minecraft:green_dye",
+    "minecraft:sugar",
+    "minecraft:pink_petals"
+  ],
+  "result": {
+    "id": "pastelpetal:matcha_latte",
+    "count": 1
+  }
+}

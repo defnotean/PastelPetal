@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "PMP",
+    "W W"
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "P": "minecraft:pink_wool",
+    "M": "minecraft:glass_pane",
+    "W": "#minecraft:planks"
+  },
+  "result": {
+    "id": "pastelpetal:vanity_mirror",
+    "count": 1
+  }
+}

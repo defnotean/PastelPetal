@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "P": "minecraft:pink_wool"
+  },
+  "result": {
+    "id": "pastelpetal:pastel_curtain",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GNG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "pastelpetal:star_halo",
+    "count": 1
+  }
+}

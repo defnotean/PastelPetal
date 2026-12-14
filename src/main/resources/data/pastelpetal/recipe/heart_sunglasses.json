@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "GIG"
+  ],
+  "key": {
+    "P": "minecraft:pink_stained_glass_pane",
+    "G": "minecraft:gold_ingot",
+    "I": "minecraft:pink_dye"
+  },
+  "result": {
+    "id": "pastelpetal:heart_sunglasses",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "pastelpetal:matcha_latte_block",
+        "state": {
+          "bites": "0"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pastelpetal:matcha_latte"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "pastelpetal:blocks/matcha_latte_block"
+}

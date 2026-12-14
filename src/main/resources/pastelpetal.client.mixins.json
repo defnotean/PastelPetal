@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ca.defnotean.pastelpetal.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["FirstPersonStyle","Poses","GestureFacing","PhotoLens","MoonSight","AnimalShape"],
+  "injectors": { "defaultRequire": 1 }
+}

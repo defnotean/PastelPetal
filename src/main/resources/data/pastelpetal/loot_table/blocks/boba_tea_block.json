@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "pastelpetal:boba_tea_block",
+        "state": {
+          "bites": "0"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pastelpetal:boba_tea"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "pastelpetal:blocks/boba_tea_block"
+}

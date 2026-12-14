@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "color=sakura": {
+      "model": "pastelpetal:block/cafe_table_sakura"
+    },
+    "color=lavender": {
+      "model": "pastelpetal:block/cafe_table_lavender"
+    },
+    "color=mint": {
+      "model": "pastelpetal:block/cafe_table_mint"
+    },
+    "color=peach": {
+      "model": "pastelpetal:block/cafe_table_peach"
+    },
+    "color=buttercream": {
+      "model": "pastelpetal:block/cafe_table_buttercream"
+    },
+    "color=sky": {
+      "model": "pastelpetal:block/cafe_table_sky"
+    }
+  }
+}

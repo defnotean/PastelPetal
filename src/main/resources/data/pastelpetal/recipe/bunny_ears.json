@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    "W W",
+    " P "
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "P": "minecraft:pink_wool"
+  },
+  "result": {
+    "id": "pastelpetal:bunny_ears",
+    "count": 1
+  }
+}

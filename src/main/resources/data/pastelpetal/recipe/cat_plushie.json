@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    "WKW",
+    " G "
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "K": "minecraft:purple_wool",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "pastelpetal:cat_plushie",
+    "count": 1
+  }
+}

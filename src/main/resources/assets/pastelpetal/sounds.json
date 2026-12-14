@@ -1,0 +1,272 @@
+{
+  "turn": {
+    "subtitle": "subtitles.pastelpetal.turn",
+    "sounds": [
+      "pastelpetal:turn"
+    ]
+  },
+  "stamp": {
+    "subtitle": "subtitles.pastelpetal.stamp",
+    "sounds": [
+      "pastelpetal:stamp"
+    ]
+  },
+  "shutter": {
+    "subtitle": "subtitles.pastelpetal.shutter",
+    "sounds": [
+      "pastelpetal:shutter"
+    ]
+  },
+  "chimes": {
+    "subtitle": "subtitles.pastelpetal.chimes",
+    "sounds": [
+      "pastelpetal:chimes"
+    ]
+  },
+  "birds": {
+    "subtitle": "subtitles.pastelpetal.birds",
+    "sounds": [
+      "pastelpetal:birds"
+    ]
+  },
+  "crickets": {
+    "subtitle": "subtitles.pastelpetal.crickets",
+    "sounds": [
+      "pastelpetal:crickets"
+    ]
+  },
+  "frogs": {
+    "subtitle": "subtitles.pastelpetal.frogs",
+    "sounds": [
+      "pastelpetal:frogs"
+    ]
+  },
+  "hearth": {
+    "subtitle": "subtitles.pastelpetal.hearth",
+    "sounds": [
+      "pastelpetal:hearth"
+    ]
+  },
+  "tea": {
+    "subtitle": "subtitles.pastelpetal.tea",
+    "sounds": [
+      "pastelpetal:tea"
+    ]
+  },
+  "camera_timer": {
+    "subtitle": "subtitles.pastelpetal.camera_timer",
+    "sounds": [
+      "pastelpetal:camera_timer"
+    ]
+  },
+  "apple_lane": {
+    "subtitle": "subtitles.pastelpetal.apple_lane",
+    "sounds": [
+      "pastelpetal:apple_lane"
+    ]
+  },
+  "tidal_pool": {
+    "subtitle": "subtitles.pastelpetal.tidal_pool",
+    "sounds": [
+      "pastelpetal:tidal_pool"
+    ]
+  },
+  "lavender_sky": {
+    "subtitle": "subtitles.pastelpetal.lavender_sky",
+    "sounds": [
+      "pastelpetal:lavender_sky"
+    ]
+  },
+  "ivory": {
+    "subtitle": "subtitles.pastelpetal.ivory",
+    "sounds": [
+      "pastelpetal:ivory"
+    ]
+  },
+  "buzz": {
+    "subtitle": "subtitles.pastelpetal.buzz",
+    "sounds": [
+      "pastelpetal:buzz"
+    ]
+  },
+  "breeze": {
+    "subtitle": "subtitles.pastelpetal.breeze",
+    "sounds": [
+      "pastelpetal:breeze"
+    ]
+  },
+  "stream": {
+    "subtitle": "subtitles.pastelpetal.stream",
+    "sounds": [
+      "pastelpetal:stream"
+    ]
+  },
+  "shimmer": {
+    "subtitle": "subtitles.pastelpetal.shimmer",
+    "sounds": [
+      "pastelpetal:shimmer"
+    ]
+  },
+  "overture_0": {
+    "subtitle": "subtitles.pastelpetal.overture_0",
+    "sounds": [
+      "pastelpetal:overture_0"
+    ]
+  },
+  "overture_1": {
+    "subtitle": "subtitles.pastelpetal.overture_1",
+    "sounds": [
+      "pastelpetal:overture_1"
+    ]
+  },
+  "overture_2": {
+    "subtitle": "subtitles.pastelpetal.overture_2",
+    "sounds": [
+      "pastelpetal:overture_2"
+    ]
+  },
+  "gift_blossom": {
+    "subtitle": "subtitles.pastelpetal.gift_blossom",
+    "sounds": [
+      "pastelpetal:gift_blossom"
+    ]
+  },
+  "gift_feline": {
+    "subtitle": "subtitles.pastelpetal.gift_feline",
+    "sounds": [
+      "pastelpetal:gift_feline"
+    ]
+  },
+  "gift_siren": {
+    "subtitle": "subtitles.pastelpetal.gift_siren",
+    "sounds": [
+      "pastelpetal:gift_siren"
+    ]
+  },
+  "gift_sprite": {
+    "subtitle": "subtitles.pastelpetal.gift_sprite",
+    "sounds": [
+      "pastelpetal:gift_sprite"
+    ]
+  },
+  "gift_celestial": {
+    "subtitle": "subtitles.pastelpetal.gift_celestial",
+    "sounds": [
+      "pastelpetal:gift_celestial"
+    ]
+  },
+  "gift_dream": {
+    "subtitle": "subtitles.pastelpetal.gift_dream",
+    "sounds": [
+      "pastelpetal:gift_dream"
+    ]
+  },
+  "gift_sugar": {
+    "subtitle": "subtitles.pastelpetal.gift_sugar",
+    "sounds": [
+      "pastelpetal:gift_sugar"
+    ]
+  },
+  "gift_kitsune": {
+    "subtitle": "subtitles.pastelpetal.gift_kitsune",
+    "sounds": [
+      "pastelpetal:gift_kitsune"
+    ]
+  },
+  "gift_honey": {
+    "subtitle": "subtitles.pastelpetal.gift_honey",
+    "sounds": [
+      "pastelpetal:gift_honey"
+    ]
+  },
+  "gift_crystal": {
+    "subtitle": "subtitles.pastelpetal.gift_crystal",
+    "sounds": [
+      "pastelpetal:gift_crystal"
+    ]
+  },
+  "gift_cloud": {
+    "subtitle": "subtitles.pastelpetal.gift_cloud",
+    "sounds": [
+      "pastelpetal:gift_cloud"
+    ]
+  },
+  "gift_cottage": {
+    "subtitle": "subtitles.pastelpetal.gift_cottage",
+    "sounds": [
+      "pastelpetal:gift_cottage"
+    ]
+  },
+  "gift_human": {
+    "subtitle": "subtitles.pastelpetal.gift_human",
+    "sounds": [
+      "pastelpetal:gift_human"
+    ]
+  },
+  "gift_moth": {
+    "subtitle": "subtitles.pastelpetal.gift_moth",
+    "sounds": [
+      "pastelpetal:gift_moth"
+    ]
+  },
+  "gift_otter": {
+    "subtitle": "subtitles.pastelpetal.gift_otter",
+    "sounds": [
+      "pastelpetal:gift_otter"
+    ]
+  },
+  "gift_stag": {
+    "subtitle": "subtitles.pastelpetal.gift_stag",
+    "sounds": [
+      "pastelpetal:gift_stag"
+    ]
+  },
+  "wishing_pool": {
+    "subtitle": "subtitles.pastelpetal.wishing_pool",
+    "sounds": [
+      "pastelpetal:wishing_pool"
+    ]
+  },
+  "pond_bloom": {
+    "subtitle": "subtitles.pastelpetal.pond_bloom",
+    "sounds": [
+      "pastelpetal:pond_bloom"
+    ]
+  },
+  "pond_answer": {
+    "subtitle": "subtitles.pastelpetal.pond_answer",
+    "sounds": [
+      "pastelpetal:pond_answer"
+    ]
+  },
+  "gem_note": {
+    "subtitle": "subtitles.pastelpetal.gem_note",
+    "sounds": [
+      "pastelpetal:gem_note"
+    ]
+  },
+  "pond_close": {
+    "subtitle": "subtitles.pastelpetal.pond_close",
+    "sounds": [
+      "pastelpetal:pond_close"
+    ]
+  },
+  "mix_pour": {
+    "subtitle": "subtitles.pastelpetal.mix_pour",
+    "sounds": [
+      "pastelpetal:mix_pour"
+    ]
+  },
+  "mix_stir": {
+    "subtitle": "subtitles.pastelpetal.mix_stir",
+    "sounds": [
+      "pastelpetal:mix_stir"
+    ]
+  },
+  "mix_shake": {
+    "subtitle": "subtitles.pastelpetal.mix_shake",
+    "sounds": [
+      "pastelpetal:mix_shake"
+    ]
+  }
+}

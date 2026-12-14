@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "LCL",
+    "LLL"
+  ],
+  "key": {
+    "B": "minecraft:brown_wool",
+    "L": "minecraft:leather",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "pastelpetal:bear_backpack",
+    "count": 1
+  }
+}

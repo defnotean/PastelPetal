@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:kitchen_counter"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/kitchen_counter"}

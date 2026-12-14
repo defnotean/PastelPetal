@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:pink_wool",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "pastelpetal:ribbon_bow",
+    "count": 1
+  }
+}

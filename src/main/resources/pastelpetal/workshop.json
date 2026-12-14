@@ -1,0 +1,2775 @@
+[
+  {
+    "id": "canopy_bed",
+    "name": "Rosewater Canopy",
+    "category": "Bedroom",
+    "kind": "bed",
+    "cost": 20,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        9,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Sleep here to set your spawn. Leave space above both halves.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_bed",
+    "base": "minecraft:cherry_planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "cloud_bed",
+    "name": "Cloud Quilt Bed",
+    "category": "Bedroom",
+    "kind": "bed",
+    "cost": 20,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        9,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Sleep here to set your spawn. Leave space above both halves.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:light_blue_bed",
+    "base": "minecraft:cherry_planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "star_bed",
+    "name": "Stargazer Bed",
+    "category": "Bedroom",
+    "kind": "bed",
+    "cost": 20,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        9,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Sleep here to set your spawn. Leave space above both halves.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:purple_bed",
+    "base": "minecraft:cherry_planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "nightstand",
+    "name": "Ribbon Nightstand",
+    "category": "Bedroom",
+    "kind": "storage",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        14,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:stick",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "dresser",
+    "name": "Cedar Dresser",
+    "category": "Bedroom",
+    "kind": "storage",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        2,
+        16,
+        15,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:chest",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "armoire",
+    "name": "Garden Wardrobe",
+    "category": "Bedroom",
+    "kind": "salon",
+    "cost": 10,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Open your outfit book and change in front of the mirror.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:leather",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "reading_lamp",
+    "name": "Bedside Tea Lamp",
+    "category": "Bedroom",
+    "kind": "light",
+    "cost": 5,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        11,
+        15
+      ],
+      [
+        7,
+        11,
+        6,
+        13,
+        17,
+        12
+      ]
+    ],
+    "light": 12,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:torch",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "tufted_headboard",
+    "name": "Tufted Headboard",
+    "category": "Bedroom",
+    "kind": "decor",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        10,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "#minecraft:wool",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 2
+  },
+  {
+    "id": "pillow_pile",
+    "name": "Sunday Pillow Pile",
+    "category": "Bedroom",
+    "kind": "lounge",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        6,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 5,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:feather",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "gingham_rug",
+    "name": "Gingham Rug",
+    "category": "Bedroom",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        0.5,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:string",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 4
+  },
+  {
+    "id": "pet_bed",
+    "name": "Cloud Pet Bed",
+    "category": "Bedroom",
+    "kind": "decor",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        3,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Sleepy companions look for their own little nest.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:rabbit_hide",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "pet_bowl",
+    "name": "Heart Pet Bowl",
+    "category": "Bedroom",
+    "kind": "bowl",
+    "cost": 3,
+    "boxes": [
+      [
+        2,
+        0,
+        3,
+        14,
+        4,
+        13
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Fill with a carrot, berry, apple, fish or pet treat. Pets visit on their own.",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:bone",
+    "base": "minecraft:clay_ball",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "scratch_post",
+    "name": "Kitty Scratcher",
+    "category": "Bedroom",
+    "kind": "decor",
+    "cost": 4,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        2,
+        15
+      ],
+      [
+        5,
+        2,
+        5,
+        11,
+        15,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:string",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "yarn_mouse",
+    "name": "Yarn Mouse",
+    "category": "Bedroom",
+    "kind": "toy",
+    "cost": 3,
+    "boxes": [
+      [
+        5,
+        0,
+        4,
+        11,
+        6,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Squeeze to call a nearby companion over to play.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:light_gray_dye",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "squeaky_ball",
+    "name": "Squeaky Ball",
+    "category": "Bedroom",
+    "kind": "toy",
+    "cost": 3,
+    "boxes": [
+      [
+        5,
+        0,
+        4,
+        11,
+        6,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Squeeze to call a nearby companion over to play.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:slime_ball",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "fridge",
+    "name": "Sorbet Fridge",
+    "category": "Kitchen",
+    "kind": "storage",
+    "cost": 12,
+    "boxes": [
+      [
+        0.5,
+        0,
+        1,
+        15.5,
+        16,
+        15.5
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:ice",
+    "base": "minecraft:iron_ingot",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "kitchen_counter",
+    "name": "Butcher Block",
+    "category": "Kitchen",
+    "kind": "surface",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        0.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 16,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:birch_slab",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "kitchen_sink",
+    "name": "Brass Tap Sink",
+    "category": "Kitchen",
+    "kind": "tap",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        0.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Turn on the tap for a steady trickle.",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:bucket",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "baking_station",
+    "name": "Sugar Oven",
+    "category": "Kitchen",
+    "kind": "bake",
+    "cost": 9,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Bake cookies, cakes and fresh pastries from your cookbook.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:furnace",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "espresso_machine",
+    "name": "Little Espresso Bar",
+    "category": "Kitchen",
+    "kind": "brew",
+    "cost": 9,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        14.6,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Choose a base, flavor, topping and cup for a custom drink.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:cocoa_beans",
+    "base": "minecraft:iron_ingot",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "cake_station",
+    "name": "Icing Turntable",
+    "category": "Kitchen",
+    "kind": "cake",
+    "cost": 8,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        12,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Finish a cake with frosting, fruit and a message.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:sugar",
+    "base": "minecraft:smooth_stone_slab",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "display_case",
+    "name": "Patisserie Case",
+    "category": "Kitchen",
+    "kind": "surface",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        14,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 4,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_pane",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "cafe_register",
+    "name": "Petal Till",
+    "category": "Kitchen",
+    "kind": "cafe",
+    "cost": 10,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        15.5,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Open your café, plan the menu and serve local orders.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:gold_ingot",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "menu_board",
+    "name": "Chalkboard Menu",
+    "category": "Kitchen",
+    "kind": "menu",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        11,
+        15,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:ink_sac",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "utensil_rack",
+    "name": "Hanging Utensils",
+    "category": "Kitchen",
+    "kind": "decor",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        1,
+        7,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:iron_nugget",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "floating_shelf",
+    "name": "Floating Shelf",
+    "category": "Kitchen",
+    "kind": "shelf",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        0,
+        7,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 6.5,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:oak_slab",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 2
+  },
+  {
+    "id": "picnic_basket",
+    "name": "Willow Picnic Basket",
+    "category": "Kitchen",
+    "kind": "picnic",
+    "cost": 6,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        9,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Share food with friends on a blanket or enjoy a solo picnic.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:apple",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "serving_tray",
+    "name": "Tea Tray",
+    "category": "Kitchen",
+    "kind": "surface",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        1.5,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 1.1,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:gold_nugget",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "sofa_left",
+    "name": "Left Chaise",
+    "category": "Living room",
+    "kind": "lounge",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        8.5,
+        16
+      ],
+      [
+        0,
+        8.5,
+        12,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 8.2,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_wool",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "sofa_middle",
+    "name": "Sofa Section",
+    "category": "Living room",
+    "kind": "lounge",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        8.5,
+        16
+      ],
+      [
+        0,
+        8.5,
+        12,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 8.2,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:white_wool",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "sofa_right",
+    "name": "Right Chaise",
+    "category": "Living room",
+    "kind": "lounge",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        8.5,
+        16
+      ],
+      [
+        0,
+        8.5,
+        12,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 8.2,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:magenta_wool",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "window_seat",
+    "name": "Window Seat",
+    "category": "Living room",
+    "kind": "lounge",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        8.5,
+        16
+      ],
+      [
+        0,
+        8.5,
+        12,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 8.2,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:light_blue_wool",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "bean_bag",
+    "name": "Mochi Beanbag",
+    "category": "Living room",
+    "kind": "lounge",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        8,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 7.5,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:slime_ball",
+    "base": "#minecraft:wool",
+    "pattern": [
+      "BAB",
+      " B "
+    ],
+    "count": 1
+  },
+  {
+    "id": "coffee_table",
+    "name": "Low Coffee Table",
+    "category": "Living room",
+    "kind": "surface",
+    "cost": 5,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        8,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 8,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:spruce_slab",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "dining_table",
+    "name": "Harvest Table",
+    "category": "Living room",
+    "kind": "surface",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        14,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 14,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:bowl",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "record_player",
+    "name": "Vinyl Console",
+    "category": "Living room",
+    "kind": "record",
+    "cost": 13,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        9,
+        15
+      ],
+      [
+        1,
+        9,
+        14,
+        15,
+        16,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Insert a music disc to play it, then tap to take it out.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:jukebox",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "movie_projector",
+    "name": "Cinema Console",
+    "category": "Living room",
+    "kind": "movie",
+    "cost": 12,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        7,
+        15
+      ],
+      [
+        0,
+        7,
+        8,
+        16,
+        17,
+        12
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Host a movie night. Choose a story and invite nearby friends.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:redstone",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "fireplace",
+    "name": "Hearthside Mantel",
+    "category": "Living room",
+    "kind": "light",
+    "cost": 10,
+    "boxes": [
+      [
+        0,
+        0,
+        2,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 14,
+    "top": 0,
+    "tip": "A glowing fire without the risk of burning your house.",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:campfire",
+    "base": "minecraft:bricks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "aquarium",
+    "name": "Lagoon Aquarium",
+    "category": "Living room",
+    "kind": "tank",
+    "cost": 10,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        16,
+        15
+      ]
+    ],
+    "light": 6,
+    "top": 10,
+    "tip": "Show up to four fish. Tap with an empty hand to take one home.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "music_box",
+    "name": "Spinning Peony",
+    "category": "Living room",
+    "kind": "music",
+    "cost": 7,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        5,
+        15
+      ],
+      [
+        1,
+        4,
+        13,
+        15,
+        14,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Wind up a tune from your music collection.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:note_block",
+    "base": "minecraft:gold_nugget",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "bookcase",
+    "name": "Pocket Library",
+    "category": "Living room",
+    "kind": "storage",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        2,
+        16,
+        16,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:book",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "linen_drapes",
+    "name": "Meadow Drapes",
+    "category": "Living room",
+    "kind": "drape",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        0,
+        11,
+        16,
+        16,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "thin",
+    "active": true,
+    "ingredient": "minecraft:paper",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 2
+  },
+  {
+    "id": "vanity_table",
+    "name": "Backstage Vanity",
+    "category": "Vanity",
+    "kind": "salon",
+    "cost": 9,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        12,
+        16
+      ],
+      [
+        2,
+        12,
+        12,
+        14,
+        18,
+        16
+      ]
+    ],
+    "light": 8,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_pane",
+    "base": "minecraft:cherry_planks",
+    "pattern": [
+      "BAB",
+      " B "
+    ],
+    "count": 1
+  },
+  {
+    "id": "floor_mirror",
+    "name": "Daisy Mirror",
+    "category": "Vanity",
+    "kind": "salon",
+    "cost": 7,
+    "boxes": [
+      [
+        2,
+        0,
+        4,
+        14,
+        1,
+        12
+      ],
+      [
+        2,
+        1,
+        9,
+        14,
+        18,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_pane",
+    "base": "minecraft:gold_nugget",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "makeup_kit",
+    "name": "Rouge Compact",
+    "category": "Vanity",
+    "kind": "salon",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        7,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_dye",
+    "base": "minecraft:gold_nugget",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "jewelry_box",
+    "name": "Velvet Jewel Box",
+    "category": "Vanity",
+    "kind": "storage",
+    "cost": 6,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        6,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:amethyst_shard",
+    "base": "#minecraft:wool",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "perfume_tray",
+    "name": "Perfume Atelier",
+    "category": "Vanity",
+    "kind": "perfume",
+    "cost": 5,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        9,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_bottle",
+    "base": "minecraft:gold_nugget",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "nail_bar",
+    "name": "Lacquer Set",
+    "category": "Vanity",
+    "kind": "nails",
+    "cost": 4,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        6,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:red_dye",
+    "base": "minecraft:glass_bottle",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "pouf",
+    "name": "Tufted Pouf",
+    "category": "Vanity",
+    "kind": "seat",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        9,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 9,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_carpet",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "rose_trellis",
+    "name": "Climbing Roses",
+    "category": "Garden",
+    "kind": "decor",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        6,
+        15,
+        16,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:rose_bush",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "flower_arch",
+    "name": "Bloom Arch",
+    "category": "Garden",
+    "kind": "decor",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        6,
+        2,
+        16,
+        10
+      ],
+      [
+        14,
+        0,
+        6,
+        16,
+        16,
+        10
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place with an open block above. Walk between the flowers.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:peony",
+    "base": "minecraft:birch_fence",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "garden_swing",
+    "name": "Honeysuckle Swing",
+    "category": "Garden",
+    "kind": "swing",
+    "cost": 6,
+    "boxes": [
+      [
+        1,
+        5,
+        1,
+        15,
+        8,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 8,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:vine",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "greenhouse",
+    "name": "Mini Greenhouse",
+    "category": "Garden",
+    "kind": "garden",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Look up wildflowers, pressing notes and your garden collection.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_pane",
+    "base": "minecraft:terracotta",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "butterfly_house",
+    "name": "Butterfly House",
+    "category": "Garden",
+    "kind": "flutter",
+    "cost": 8,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        15,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Use a full Butterfly Net to settle a guest. An empty hand takes the net and guest back.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:glass_pane",
+    "base": "minecraft:honeycomb",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "fountain",
+    "name": "Wishing Fountain",
+    "category": "Garden",
+    "kind": "tap",
+    "cost": 9,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        5,
+        16
+      ],
+      [
+        3,
+        5,
+        3,
+        13,
+        14,
+        13
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:water_bucket",
+    "base": "minecraft:quartz_block",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "flower_basket",
+    "name": "Cut Flowers",
+    "category": "Garden",
+    "kind": "decor",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        12,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:cornflower",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "bud_vase",
+    "name": "Ribbon Vase",
+    "category": "Garden",
+    "kind": "vase",
+    "cost": 5,
+    "boxes": [
+      [
+        4,
+        0,
+        4,
+        12,
+        8,
+        12
+      ],
+      [
+        5,
+        8,
+        5,
+        11,
+        12,
+        11
+      ]
+    ],
+    "light": 0,
+    "top": 7,
+    "tip": "Add three stems, then use paper to wrap a bouquet. Tap with an empty hand to take one stem back.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_dye",
+    "base": "minecraft:clay_ball",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "monstera",
+    "name": "Big Leaf Planter",
+    "category": "Garden",
+    "kind": "decor",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        14,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:jungle_leaves",
+    "base": "minecraft:clay_ball",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "mailbox",
+    "name": "Love Letter Box",
+    "category": "Garden",
+    "kind": "mail",
+    "cost": 6,
+    "boxes": [
+      [
+        5,
+        0,
+        5,
+        11,
+        8,
+        11
+      ],
+      [
+        1,
+        8,
+        1,
+        15,
+        16,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Read letters and send sealed parcels. Only you can read your inbox.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:paper",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "festival_board",
+    "name": "Town Noticeboard",
+    "category": "Garden",
+    "kind": "calendar",
+    "cost": 7,
+    "boxes": [
+      [
+        6,
+        0,
+        6,
+        10,
+        12,
+        10
+      ],
+      [
+        1,
+        12,
+        3,
+        15,
+        19,
+        6
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:clock",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "string_lights",
+    "name": "Party Festoon",
+    "category": "Lighting",
+    "kind": "light",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        8,
+        9,
+        16,
+        15,
+        12
+      ]
+    ],
+    "light": 13,
+    "top": 0,
+    "tip": "",
+    "flags": "thin",
+    "active": true,
+    "ingredient": "minecraft:glow_berries",
+    "base": "minecraft:string",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 3
+  },
+  {
+    "id": "scented_candles",
+    "name": "Candle Trio",
+    "category": "Lighting",
+    "kind": "light",
+    "cost": 4,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        9,
+        14
+      ]
+    ],
+    "light": 11,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:honeycomb",
+    "base": "minecraft:string",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "paper_lantern",
+    "name": "Paper Lantern",
+    "category": "Lighting",
+    "kind": "light",
+    "cost": 5,
+    "boxes": [
+      [
+        3,
+        1,
+        3,
+        13,
+        16,
+        13
+      ]
+    ],
+    "light": 14,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:lantern",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "neon_heart",
+    "name": "Neon Heart",
+    "category": "Lighting",
+    "kind": "light",
+    "cost": 5,
+    "boxes": [
+      [
+        2,
+        1,
+        12,
+        14,
+        15,
+        15
+      ]
+    ],
+    "light": 15,
+    "top": 0,
+    "tip": "",
+    "flags": "thin",
+    "active": true,
+    "ingredient": "minecraft:glow_ink_sac",
+    "base": "minecraft:pink_dye",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "wind_chimes",
+    "name": "Glass Wind Chimes",
+    "category": "Lighting",
+    "kind": "chime",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        1,
+        2,
+        14,
+        16,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Tap to play a note. A breeze or rainfall can make them sing.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:amethyst_shard",
+    "base": "minecraft:string",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "wish_lamp",
+    "name": "Starry Night Light",
+    "category": "Lighting",
+    "kind": "light",
+    "cost": 4,
+    "boxes": [
+      [
+        5,
+        0,
+        5,
+        11,
+        8,
+        11
+      ]
+    ],
+    "light": 10,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:torch",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "writing_desk",
+    "name": "Correspondence Desk",
+    "category": "Studio",
+    "kind": "mail",
+    "cost": 7,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        12,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:feather",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "gaming_desk",
+    "name": "Sunset Gaming Desk",
+    "category": "Studio",
+    "kind": "light",
+    "cost": 10,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        12,
+        16
+      ],
+      [
+        0,
+        12,
+        10,
+        16,
+        18,
+        14
+      ]
+    ],
+    "light": 7,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:redstone_lamp",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "monitor",
+    "name": "Dusk Monitor",
+    "category": "Studio",
+    "kind": "light",
+    "cost": 5,
+    "boxes": [
+      [
+        0,
+        0,
+        4,
+        16,
+        15,
+        13
+      ]
+    ],
+    "light": 5,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:redstone",
+    "base": "minecraft:glass_pane",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "keyboard",
+    "name": "Candy Keycaps",
+    "category": "Studio",
+    "kind": "chime",
+    "cost": 4,
+    "boxes": [
+      [
+        1,
+        0,
+        4,
+        15,
+        1.5,
+        12
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Tap for a tiny musical key click.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:redstone",
+    "base": "minecraft:stone_button",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "drawing_tablet",
+    "name": "Pocket Sketchpad",
+    "category": "Studio",
+    "kind": "album",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        1.5,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:ink_sac",
+    "base": "minecraft:glass",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "flower_press",
+    "name": "Botanical Press",
+    "category": "Studio",
+    "kind": "garden",
+    "cost": 4,
+    "boxes": [
+      [
+        1,
+        0,
+        2,
+        15,
+        6,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:poppy",
+    "base": "minecraft:oak_slab",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "photo_frame",
+    "name": "Gallery Frame",
+    "category": "Studio",
+    "kind": "frame",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        0,
+        13,
+        16,
+        16,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 8,
+    "tip": "",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:item_frame",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "photo_string",
+    "name": "Clipped Memories",
+    "category": "Studio",
+    "kind": "string",
+    "cost": 5,
+    "boxes": [
+      [
+        0,
+        5,
+        13,
+        16,
+        14,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 9,
+    "tip": "",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:item_frame",
+    "base": "minecraft:string",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "wall_calendar",
+    "name": "Petal Calendar",
+    "category": "Studio",
+    "kind": "calendar",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        0,
+        13,
+        16,
+        16,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:clock",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "collectors_shelf",
+    "name": "Curiosity Shelf",
+    "category": "Studio",
+    "kind": "shelf",
+    "cost": 5,
+    "boxes": [
+      [
+        0,
+        0,
+        3,
+        16,
+        16,
+        13
+      ]
+    ],
+    "light": 0,
+    "top": 6,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:amethyst_shard",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "design_table",
+    "name": "Drafting Table",
+    "category": "Studio",
+    "kind": "catalog",
+    "cost": 6,
+    "boxes": [
+      [
+        0,
+        0,
+        1,
+        16,
+        14,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:map",
+    "base": "#minecraft:planks",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "bubble_bath",
+    "name": "Bubble Tub",
+    "category": "Bathroom",
+    "kind": "bath",
+    "cost": 8,
+    "boxes": [
+      [
+        0,
+        0,
+        0,
+        16,
+        5,
+        16
+      ],
+      [
+        0,
+        5,
+        0,
+        2,
+        10,
+        16
+      ],
+      [
+        14,
+        5,
+        0,
+        16,
+        10,
+        16
+      ],
+      [
+        2,
+        5,
+        0,
+        14,
+        10,
+        2
+      ],
+      [
+        2,
+        5,
+        14,
+        14,
+        10,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 5,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:water_bucket",
+    "base": "minecraft:white_terracotta",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "washbasin",
+    "name": "Porcelain Basin",
+    "category": "Bathroom",
+    "kind": "tap",
+    "cost": 6,
+    "boxes": [
+      [
+        4,
+        0,
+        5,
+        12,
+        10,
+        13
+      ],
+      [
+        1,
+        10,
+        2,
+        15,
+        14,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": true,
+    "ingredient": "minecraft:bucket",
+    "base": "minecraft:white_terracotta",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "towel_rail",
+    "name": "Hanging Towel",
+    "category": "Bathroom",
+    "kind": "decor",
+    "cost": 4,
+    "boxes": [
+      [
+        0,
+        2,
+        10,
+        16,
+        15,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:white_carpet",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "towels",
+    "name": "Spa Towels",
+    "category": "Bathroom",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        2,
+        0,
+        3,
+        14,
+        7,
+        13
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:white_carpet",
+    "base": "minecraft:string",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "hamper",
+    "name": "Laundry Hamper",
+    "category": "Bathroom",
+    "kind": "storage",
+    "cost": 5,
+    "boxes": [
+      [
+        1,
+        0,
+        1,
+        15,
+        15,
+        15
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:bamboo",
+    "base": "minecraft:stick",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "bath_oils",
+    "name": "Rose Bath Oils",
+    "category": "Bathroom",
+    "kind": "perfume",
+    "cost": 4,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        8,
+        14
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:pink_petals",
+    "base": "minecraft:glass_bottle",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  },
+  {
+    "id": "meadow_paper",
+    "name": "Wildflower Paper",
+    "category": "Wall coverings",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        14.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place flush against a wall. Use the wand to match your room.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:azure_bluet",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 8
+  },
+  {
+    "id": "gingham_paper",
+    "name": "Gingham Paper",
+    "category": "Wall coverings",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        14.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place flush against a wall. Use the wand to match your room.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:pink_dye",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 8
+  },
+  {
+    "id": "star_paper",
+    "name": "Midnight Paper",
+    "category": "Wall coverings",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        14.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place flush against a wall. Use the wand to match your room.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:glow_berries",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 8
+  },
+  {
+    "id": "ceramic_tile",
+    "name": "Glazed Tiles",
+    "category": "Wall coverings",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        14.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place flush against a wall. Use the wand to match your room.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:clay_ball",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 8
+  },
+  {
+    "id": "wainscot",
+    "name": "Painted Paneling",
+    "category": "Wall coverings",
+    "kind": "decor",
+    "cost": 3,
+    "boxes": [
+      [
+        0,
+        0,
+        14.5,
+        16,
+        16,
+        16
+      ]
+    ],
+    "light": 0,
+    "top": 0,
+    "tip": "Place flush against a wall. Use the wand to match your room.",
+    "flags": "thin",
+    "active": false,
+    "ingredient": "minecraft:stick",
+    "base": "minecraft:paper",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 8
+  },
+  {
+    "id": "wishing_pool",
+    "name": "Wishing Pool",
+    "category": "Garden",
+    "kind": "wishes",
+    "cost": 8,
+    "boxes": [
+      [
+        2,
+        0,
+        2,
+        14,
+        3,
+        14
+      ],
+      [
+        4,
+        3,
+        4,
+        12,
+        7,
+        12
+      ],
+      [
+        0.5,
+        7,
+        0.5,
+        15.5,
+        11.75,
+        15.5
+      ]
+    ],
+    "light": 12,
+    "top": 0,
+    "tip": "Visit the Petalborn pool or send up four wish lanterns. Leave three blocks clear above the water.",
+    "flags": "",
+    "active": false,
+    "ingredient": "minecraft:amethyst_shard",
+    "base": "minecraft:glass",
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "count": 1
+  }
+]

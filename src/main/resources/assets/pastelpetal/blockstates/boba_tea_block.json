@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "pastelpetal:block/boba_tea_0"
+    },
+    "bites=1": {
+      "model": "pastelpetal:block/boba_tea_1"
+    },
+    "bites=2": {
+      "model": "pastelpetal:block/boba_tea_2"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PPP",
+    " S "
+  ],
+  "key": {
+    "P": "minecraft:pink_wool",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "pastelpetal:pastel_beret",
+    "count": 1
+  }
+}

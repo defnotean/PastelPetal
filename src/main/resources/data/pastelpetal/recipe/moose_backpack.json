@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "BCB",
+    "LLL"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "B": "minecraft:brown_wool",
+    "C": "minecraft:chest",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "pastelpetal:moose_backpack",
+    "count": 1
+  }
+}

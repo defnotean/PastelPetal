@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "WMW",
+    " W "
+  ],
+  "key": {
+    "S": "minecraft:sugar",
+    "W": "minecraft:wheat",
+    "M": "minecraft:pink_dye"
+  },
+  "result": {
+    "id": "pastelpetal:star_cookie",
+    "count": 4
+  }
+}

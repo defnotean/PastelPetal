@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "S S",
+    " G "
+  ],
+  "key": {
+    "P": "minecraft:pink_wool",
+    "S": "minecraft:stick",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "pastelpetal:cat_ears",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "color=sakura": {
+      "model": "pastelpetal:block/firefly_jar_sakura"
+    },
+    "color=lavender": {
+      "model": "pastelpetal:block/firefly_jar_lavender"
+    },
+    "color=mint": {
+      "model": "pastelpetal:block/firefly_jar_mint"
+    },
+    "color=peach": {
+      "model": "pastelpetal:block/firefly_jar_peach"
+    },
+    "color=buttercream": {
+      "model": "pastelpetal:block/firefly_jar_buttercream"
+    },
+    "color=sky": {
+      "model": "pastelpetal:block/firefly_jar_sky"
+    }
+  }
+}

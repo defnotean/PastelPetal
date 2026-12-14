@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "color=sakura": {
+      "model": "pastelpetal:block/pastel_waystone_sakura"
+    },
+    "color=lavender": {
+      "model": "pastelpetal:block/pastel_waystone_lavender"
+    },
+    "color=mint": {
+      "model": "pastelpetal:block/pastel_waystone_mint"
+    },
+    "color=peach": {
+      "model": "pastelpetal:block/pastel_waystone_peach"
+    },
+    "color=buttercream": {
+      "model": "pastelpetal:block/pastel_waystone_buttercream"
+    },
+    "color=sky": {
+      "model": "pastelpetal:block/pastel_waystone_sky"
+    }
+  }
+}

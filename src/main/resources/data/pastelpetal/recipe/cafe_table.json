@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WCW",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "C": "minecraft:pink_carpet",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "pastelpetal:cafe_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FBF",
+    "PPP"
+  ],
+  "key": {
+    "F": "minecraft:pink_petals",
+    "B": "minecraft:dirt",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "pastelpetal:flower_box",
+    "count": 1
+  }
+}

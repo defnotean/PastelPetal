@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "S S",
+    "PSP"
+  ],
+  "key": {
+    "P": "minecraft:pink_dye",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "pastelpetal:friendship_bracelet",
+    "count": 1
+  }
+}

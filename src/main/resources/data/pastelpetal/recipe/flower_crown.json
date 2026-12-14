@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FPF",
+    "F F",
+    "FFF"
+  ],
+  "key": {
+    "F": "minecraft:pink_petals",
+    "P": "minecraft:allium"
+  },
+  "result": {
+    "id": "pastelpetal:flower_crown",
+    "count": 1
+  }
+}

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "butter_croissant",
+    "name": "Butter Croissant",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:wheat",
+      "minecraft:egg"
+    ],
+    "note": "Flaky pastry with a honey-colored crust.",
+    "festival": -1
+  },
+  {
+    "id": "cinnamon_swirl",
+    "name": "Cinnamon Swirl",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:cocoa_beans"
+    ],
+    "note": "Chocolate curls in a soft bun.",
+    "festival": -1
+  },
+  {
+    "id": "berry_waffle",
+    "name": "Berry Waffle",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:egg",
+      "pastelpetal:strawberry"
+    ],
+    "note": "Sweet pockets filled with strawberries.",
+    "festival": -1
+  },
+  {
+    "id": "honey_toast",
+    "name": "Honey Toast",
+    "ingredients": [
+      "minecraft:bread",
+      "minecraft:honey_bottle"
+    ],
+    "note": "Golden toast with a runny honey center.",
+    "festival": -1
+  },
+  {
+    "id": "peach_mochi",
+    "name": "Orchard Mochi",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:apple",
+      "minecraft:sugar"
+    ],
+    "note": "Pillowy rice cakes with an apple center.",
+    "festival": -1
+  },
+  {
+    "id": "star_parfait",
+    "name": "Starlight Parfait",
+    "ingredients": [
+      "minecraft:glass_bottle",
+      "minecraft:sweet_berries",
+      "minecraft:glow_berries"
+    ],
+    "note": "Fruit, cream and a tiny star.",
+    "festival": -1
+  },
+  {
+    "id": "rose_cupcake",
+    "name": "Blossom Cupcake",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:pink_petals",
+      "minecraft:sugar"
+    ],
+    "note": "A piped rose with a sugar leaf.",
+    "festival": -1
+  },
+  {
+    "id": "cookie_sandwich",
+    "name": "Cookie Sandwich",
+    "ingredients": [
+      "minecraft:cookie",
+      "minecraft:cookie",
+      "minecraft:milk_bucket"
+    ],
+    "note": "Two chocolate cookies with cool cream.",
+    "festival": -1
+  },
+  {
+    "id": "berry_cheesecake",
+    "name": "Berry Cheesecake",
+    "ingredients": [
+      "minecraft:milk_bucket",
+      "minecraft:wheat",
+      "minecraft:sweet_berries"
+    ],
+    "note": "A blackberry ribbon over vanilla cream.",
+    "festival": -1
+  },
+  {
+    "id": "dango",
+    "name": "Meadow Dango",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:fern"
+    ],
+    "note": "Three little dumplings on a stick.",
+    "festival": -1
+  },
+  {
+    "id": "marble_bun",
+    "name": "Marble Bun",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:cocoa_beans"
+    ],
+    "note": "A cocoa bun with a sleepy bear face.",
+    "festival": -1
+  },
+  {
+    "id": "garden_sandwich",
+    "name": "Garden Sandwich",
+    "ingredients": [
+      "minecraft:bread",
+      "minecraft:carrot",
+      "minecraft:beetroot"
+    ],
+    "note": "Crisp vegetables between two triangles of bread.",
+    "festival": -1
+  },
+  {
+    "id": "sakura_roll",
+    "name": "Sakura Roll",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:pink_petals",
+      "minecraft:egg"
+    ],
+    "note": "A swirl of cream and cherry petals.",
+    "festival": 0
+  },
+  {
+    "id": "beehive_tart",
+    "name": "Beehive Tart",
+    "ingredients": [
+      "minecraft:honey_bottle",
+      "minecraft:egg",
+      "minecraft:wheat"
+    ],
+    "note": "Layers of custard topped with honey.",
+    "festival": 1
+  },
+  {
+    "id": "sunshine_sundae",
+    "name": "Sunshine Sundae",
+    "ingredients": [
+      "minecraft:milk_bucket",
+      "minecraft:melon_slice",
+      "minecraft:sugar"
+    ],
+    "note": "Watermelon and cream to cool you down.",
+    "festival": 6
+  },
+  {
+    "id": "tide_cookie",
+    "name": "Sea Glass Cookie",
+    "ingredients": [
+      "minecraft:cookie",
+      "minecraft:sugar",
+      "minecraft:blue_orchid"
+    ],
+    "note": "Blue sugar in a soft shell pattern.",
+    "festival": 2
+  },
+  {
+    "id": "lantern_mooncake",
+    "name": "Lantern Mooncake",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:glow_berries",
+      "minecraft:egg"
+    ],
+    "note": "A moon motif pressed into golden pastry.",
+    "festival": 4
+  },
+  {
+    "id": "pumpkin_bun",
+    "name": "Pumpkin Bun",
+    "ingredients": [
+      "minecraft:pumpkin",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ],
+    "note": "Soft pumpkin pastry with a little stem.",
+    "festival": 3
+  },
+  {
+    "id": "midnight_macaron",
+    "name": "Midnight Macaron",
+    "ingredients": [
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:cocoa_beans"
+    ],
+    "note": "Two violet shells with a dusting of stars.",
+    "festival": 7
+  },
+  {
+    "id": "snowflake_cocoa",
+    "name": "Snowfall Cocoa",
+    "ingredients": [
+      "minecraft:milk_bucket",
+      "minecraft:cocoa_beans",
+      "minecraft:snowball"
+    ],
+    "note": "A warm cup dotted with marshmallows.",
+    "festival": 5
+  }
+]

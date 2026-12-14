@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"condition":{"type":"minecraft:survives_explosion"},"entries":[{"type":"minecraft:item","name":"pastelpetal:nail_bar"}],"rolls":1}],"random_sequence":"pastelpetal:blocks/nail_bar"}

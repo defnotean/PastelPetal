@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pastelpetal",
+  "version": "${version}",
+  "name": "PastelPetal",
+  "description": "Design a home, run a café, raise companions and make memories together. Open your Cozy Journal for outfits, recipes, festivals and day trips.",
+  "authors": [
+    "defnotean"
+  ],
+  "license": "MIT",
+  "icon": "assets/pastelpetal/icon.png",
+  "environment": "*",
+  "mixins": [{"config":"pastelpetal.client.mixins.json","environment":"client"}],
+  "entrypoints": {
+    "main": [
+      "ca.defnotean.pastelpetal.PastelPetalMod"
+    ],
+    "client": [
+      "ca.defnotean.pastelpetal.client.PastelPetalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
